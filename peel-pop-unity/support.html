@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — PEEL POP! Unbox &amp; Sort</title>
+  <style>
+    :root {
+      --cream: #FCF4F1;
+      --card: #FFFFFF;
+      --cocoa: #4A3229;
+      --muted: #7B5D52;
+      --peach: #FF9A76;
+      --border: #EED9D0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--cream);
+      color: var(--cocoa);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 24px;
+      padding: 32px 28px;
+      box-shadow: 0 12px 30px rgba(74, 50, 41, 0.08);
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 2px dashed var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 24px;
+    }
+    .lang-toggle button {
+      border: 2px solid var(--border);
+      background: var(--cream);
+      color: var(--cocoa);
+      padding: 6px 14px;
+      border-radius: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .lang-toggle button.active {
+      background: var(--peach);
+      border-color: var(--peach);
+      color: #FFFFFF;
+    }
+    h1 { margin: 0 0 4px; font-size: 28px; }
+    h2 { margin-top: 26px; font-size: 19px; }
+    .faq {
+      background: #FFF9F7;
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin: 14px 0;
+    }
+    .faq h3 { margin: 0 0 6px; font-size: 16px; color: var(--cocoa); }
+    .faq p { margin: 0; color: var(--muted); }
+    .cta {
+      display: inline-block;
+      margin-top: 12px;
+      background: var(--peach);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 700;
+      padding: 10px 20px;
+      border-radius: 14px;
+    }
+    .footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 2px dashed var(--border);
+      font-size: 14px;
+      color: var(--muted);
+    }
+    a { color: #D9653B; font-weight: 600; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div>
+        <h1>PEEL POP! — Player Support</h1>
+        <small>Version 1.1.0 &bull; iOS &amp; Android</small>
+      </div>
+      <div class="lang-toggle">
+        <button id="btn-en" class="active" onclick="setLang('en')">English</button>
+        <button id="btn-vi" onclick="setLang('vi')">Tiếng Việt</button>
+      </div>
+    </div>
+
+    <section id="sec-en">
+      <p>Need help with a level, collectible shelf, or purchase? Check the quick answers below or email our team directly.</p>
+      <a class="cta" href="mailto:support@peelpopstudio.com?subject=PEEL%20POP%20Support">Email support@peelpopstudio.com</a>
+
+      <h2>Frequently Asked Questions</h2>
+
+      <div class="faq">
+        <h3>How do I restore my "No Ads Pack" on a new device?</h3>
+        <p>Sign in with the same Apple ID or Google Play account, open <strong>PEEL POP!</strong>, tap <strong>Settings</strong> (gear icon) or <strong>Shop</strong>, and press <strong>Restore Purchases</strong>. Your No Ads entitlement will unlock immediately at no extra cost.</p>
+      </div>
+
+      <div class="faq">
+        <h3>Why can't I peel a glowing or iced tape strip?</h3>
+        <p>A tape strip is locked if another strip crosses over it — tap it to flash the blocking strip in amber gold. Frosted ice strips (Level 45+) thaw automatically when you peel neighboring strips around them.</p>
+      </div>
+
+      <div class="faq">
+        <h3>Does PEEL POP! track me for ads?</h3>
+        <p>No. All optional ads in PEEL POP! run in strict Non-Tracking / Non-Personalized mode with zero IDFA collection. See our <a href="./privacy-policy.html">Privacy Policy</a> for details.</p>
+      </div>
+
+      <div class="faq">
+        <h3>How do I report a bug or billing issue?</h3>
+        <p>Email <a href="mailto:support@peelpopstudio.com">support@peelpopstudio.com</a> with your device model, OS version, current level number, and (for store receipts) your Apple/Google order ID. We reply within 24–48 business hours.</p>
+      </div>
+    </section>
+
+    <section id="sec-vi" class="hidden">
+      <p>Bạn cần hỗ trợ về màn chơi, kệ sưu tầm 3D hay gói mua trong ứng dụng? Xem nhanh các câu hỏi dưới đây hoặc gửi email trực tiếp cho đội ngũ hỗ trợ.</p>
+      <a class="cta" href="mailto:support@peelpopstudio.com?subject=PEEL%20POP%20Ho%20Tro">Gửi email support@peelpopstudio.com</a>
+
+      <h2>Câu hỏi thường gặp</h2>
+
+      <div class="faq">
+        <h3>Làm sao khôi phục "Gói Tắt Quảng Cáo" khi đổi máy?</h3>
+        <p>Đăng nhập đúng tài khoản Apple ID hoặc Google Play đã mua, mở <strong>PEEL POP!</strong>, vào <strong>Cài Đặt</strong> (biểu tượng bánh răng) hoặc <strong>Cửa Hàng</strong> rồi bấm <strong>Khôi Phục Mua</strong>. Quyền tắt quảng cáo sẽ được mở lại ngay hoàn toàn miễn phí.</p>
+      </div>
+
+      <div class="faq">
+        <h3>Vì sao có dải băng không bóc được hoặc bị đóng băng?</h3>
+        <p>Dải băng bị khóa khi có dải khác đè lên — chạm vào dải bị khóa để thấy viền vàng chỉ đúng dải đang đè. Dải băng đóng băng (từ Màn 45+) sẽ tự tan băng khi bạn bóc các dải nằm cạnh nó.</p>
+      </div>
+
+      <div class="faq">
+        <h3>PEEL POP! có theo dõi người dùng để chạy quảng cáo không?</h3>
+        <p>Không. Mọi quảng cáo trong PEEL POP! đều chạy chế độ Không theo dõi / Không cá nhân hóa và không thu thập IDFA. Xem thêm tại <a href="./privacy-policy.html">Chính sách Quyền riêng tư</a>.</p>
+      </div>
+
+      <div class="faq">
+        <h3>Cách báo lỗi kỹ thuật hoặc hóa đơn</h3>
+        <p>Gửi email tới <a href="mailto:support@peelpopstudio.com">support@peelpopstudio.com</a> kèm dòng máy, phiên bản iOS/Android, số màn chơi hiện tại và mã đơn hàng (nếu liên quan IAP). Chúng tôi phản hồi trong 24–48 giờ làm việc.</p>
+      </div>
+    </section>
+
+    <div class="footer">
+      <a href="./privacy-policy.html">Privacy Policy / Quyền riêng tư</a> &nbsp;&bull;&nbsp; &copy; 2026 Peel Pop Studio
+    </div>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('sec-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('sec-vi').classList.toggle('hidden', lang !== 'vi');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('vi')) setLang('vi');
+  </script>
+</body>
+</html>
